@@ -60,6 +60,5 @@ Aquí podrás ver de manera dinámica el reflejo de mi actividad diaria y desarr
 
 ## 📬 Conéctate conmigo
 
-Estoy siempre abierto a debatir sobre arquitectura de sistemas, optimización de hardware o flujos de trabajo productivos. Puedes encontrarme o seguir mis proyectos de ingeniería aquí en GitHub.
 
 > *"La mejor forma de predecir el futuro es implementarlo."*
